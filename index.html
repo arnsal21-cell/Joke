@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+<p>Click here to see a cow</p>
+<style>
+  .hidden {
+    display: none;
+  }
+</style>
+
+<img id="myImage" src="cow.jpg" class="hidden">
+<button onclick="showImage()">Show Image</button>
+
+<script>
+  function showImage() {
+    document.getElementById("myImage").classList.remove("hidden");
+  }
+</script>
+
+
+<p id="demo2"> Click this button to hear a joke!</p>
+
+<button type="button" onclick='document.getElementById("demo2").innerHTML = "Ground beef!"'>What do you call a cow no legs?</button><br>
+
+<p id="demo3"> Im off to go get some milk</p>
+
+<button type="button" onclick="document.getElementById('demo3').style.display='none'">(Get some milk)</button><br>
+
+<p id="demo" style="display:none">(Im back with the milk!)</p>
+
+<button type="button" onclick="document.getElementById('demo').style.display='block'">(Return)</button>
+</body>
+</body>
+</html>
